@@ -1,3 +1,3 @@
 # demo
 this is a 1st demo git
-author usman ghani
+author Osman ghani
